@@ -1,0 +1,3 @@
+# Welcome to the Silver-Cplusplus wiki! 
+---------------------------------------------------------------------------------------------------------
+Anyone can contribute to this wiki, so please feel free to correct any mistakes and add missing information! Silver C++ is a library for game development and anyone can use it and it is simple and easy to learn. It provides a variety of functions and components such as Object management, Threading, Keyboard Input, Fluid mechanism, Animations, and more! 
