@@ -45,10 +45,11 @@ Representation of 3D vectors and points. This class is used in places where 3D p
 | `operator+`                     | Adds two `Vector3` objects component-wise.                              |
 | `operator-`                     | Subtracts one `Vector3` object from another component-wise.            |
 | `operator*`                     | Multiplies the vector by a scalar value.                                |
-| `operator/`                     | Divides each component of the vector by a scalar. |
+| `operator/`                     | Divides the vector by a scalar value. |
 | `operator+=`                    | Adds another `Vector3` to the current vector and assigns the result back.|
 | `operator-=`                    | Subtracts another `Vector3` from the current vector and assigns the result back.|
 | `operator*=`                    | Multiplies the current vector by a scalar and assigns the result back.  |
+| `operator/=`                    | Devides the current vector by a scalar and assigns the result back.  |
 | `operator==`                    | Checks if two `Vector3` objects are equal by comparing `x`, `y`, and `z` components.|
 | `operator!=`                    | Checks if two `Vector3` objects are not equal by negating the result of the equality operator.|
 | `operator<`                     | Compares two `Vector3` objects lexicographically based on their `x`, `y`, and `z` components.|
