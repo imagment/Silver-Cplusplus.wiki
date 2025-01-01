@@ -24,6 +24,7 @@ a Vector3 is used.
 | Name         | Description |
 |--------------|-------------|
 | `magnitude()`| Returns the length (magnitude) of the vector. |
+| `magnitudeSqr()`| Returns the length (magnitude) of the vector. |
 | `normalized()`| Returns a unit vector in the same direction as the original vector (with magnitude 1). If the magnitude is 0, it returns the zero vector. |
 
 ### Operators
