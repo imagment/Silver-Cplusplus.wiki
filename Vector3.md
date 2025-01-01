@@ -29,13 +29,6 @@ Representation of 3D vectors and points. This class is used in places where 3D p
 | `magnitude()`| Returns the length (magnitude) of the vector.                                       |
 | `magnitudeSqr()`| Returns the squared length (magnitude) of the vector.                                       |
 | `normalized()`| Returns a unit vector in the same direction as the original vector (with magnitude 1). If the magnitude is 0, it returns the zero vector. |
-| `angleBetween`       | Calculates the angle between two vectors using the dot product formula. |
-| `clampMagnitude`     | Returns a copy of the vector with its magnitude clamped to a maximum length. |
-| `distanceTo`         | Calculates the Euclidean distance between two vectors. |
-| `dotProduct`         | Computes the dot product between two vectors, indicating their directional similarity. |
-| `normalize`          | Scales the vector to have a magnitude of 1. Returns the zero vector if the magnitude is 0. |
-| `scale`              | Multiplies two vectors component-wise, resulting in a vector with the product of the corresponding components. |
-| `smoothDamp`         | Smoothly changes a vector towards a target over time, useful for easing movement. |
 
 
 ### Operators
