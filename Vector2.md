@@ -37,7 +37,7 @@ a Vector3 is used.
 | `operator/`                     | Devides the vector by a scalar value. |
 | `operator+=`                    | Adds another `Vector2` to the current vector and assigns the result back. |
 | `operator-=`                    | Subtracts another `Vector2` from the current vector and assigns the result back. |
-| `operator*=`                    | Multiplies the current vector by a scalar and assigns the result back. |
+| `operator/=`                    | Devides the current vector by a scalar and assigns the result back.  |
 | `operator==`                    | Checks if two `Vector2` objects are equal by comparing `x` and `y` components. |
 | `operator!=`                    | Checks if two `Vector2` objects are not equal by negating the result of the equality operator. |
 | `operator[]` (Const)            | Allows access to the `x` or `y` component of the vector by index (0 for `x`, 1 for `y`). Returns `-1` for invalid indices. |
