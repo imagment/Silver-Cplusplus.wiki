@@ -34,6 +34,7 @@ a Vector3 is used.
 | `operator+`                     | Adds two `Vector2` objects component-wise. |
 | `operator-`                     | Subtracts one `Vector2` object from another component-wise. |
 | `operator*`                     | Multiplies the vector by a scalar value. |
+| `operator/`                     | Devides the vector by a scalar value. |
 | `operator+=`                    | Adds another `Vector2` to the current vector and assigns the result back. |
 | `operator-=`                    | Subtracts another `Vector2` from the current vector and assigns the result back. |
 | `operator*=`                    | Multiplies the current vector by a scalar and assigns the result back. |
