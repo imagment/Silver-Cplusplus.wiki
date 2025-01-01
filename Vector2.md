@@ -1,5 +1,3 @@
-## Vector2
-
 ### Explanation
 Representation of 2D vectors and points. This class is used in some places to represent 2D positions and vectors. In the majority of other cases,
 a Vector3 is used. 
