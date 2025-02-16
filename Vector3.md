@@ -24,11 +24,23 @@ Representation of 3D vectors and points. This class is used in places where 3D p
 
 ### Functions
 
-| Name         | Description                                                                         |
-|--------------|-------------------------------------------------------------------------------------|
-| `magnitude()`| Returns the length (magnitude) of the vector.                                       |
-| `magnitudeSqr()`| Returns the squared length (magnitude) of the vector.                                       |
-| `normalized()`| Returns a unit vector in the same direction as the original vector (with magnitude 1). If the magnitude is 0, it returns the zero vector. |
+| Name                     | Description                                                                 |
+|--------------------------|-----------------------------------------------------------------------------|
+| `magnitude()`            | Returns the length (magnitude) of the vector.                               |
+| `magnitudeSqr()`         | Returns the squared length (magnitude) of the vector.                       |
+| `dotProduct(v1, v2)`     | Computes and returns the dot product of two Vector3 objects.                |
+| `crossProduct(v1, v2)`   | Computes and returns the cross product of two Vector3 objects as a Vector3. |
+| `VectorAngle(v1, v2)`    | Returns the angle between two Vector3 objects in radians.                   |
+| `VectorLerp(v1, v2, t)`  | Performs linear interpolation between two Vector3 objects.                  |
+| `VectorReflect(v, n)`    | Computes and returns the reflection of a vector off a surface normal.       |
+| `VectorMin(v1, v2)`      | Computes and returns the component-wise minimum of two Vector3 objects.     |
+| `VectorMax(v1, v2)`      | Computes and returns the component-wise maximum of two Vector3 objects.     |
+| `VectorRotate(v, angle)` | Rotates a Vector3 object by a given angle around the Z-axis.                |
+| `VectorMoveTowards(v, target, maxDistance)` | Moves a Vector3 object towards a target by a maximum distance.    |
+| `VectorClamp(v, min, max)` | Clamps a Vector3 object within a minimum and maximum Vector3 bounds.      |
+| `VectorClampValue(v, min, max)` | Clamps the magnitude of a Vector3 object between a minimum and maximum value. |
+| `VectorRefract(v, n, r)` | Computes the refraction of a Vector3 object through a surface with a normal and a refraction ratio. |
+
 
 
 ### Operators
@@ -46,7 +58,7 @@ Representation of 3D vectors and points. This class is used in places where 3D p
 | `operator==`                    | Checks if two `Vector3` objects are equal by comparing `x`, `y`, and `z` components.|
 | `operator!=`                    | Checks if two `Vector3` objects are not equal by negating the result of the equality operator.|
 | `operator<`                     | Compares two `Vector3` objects lexicographically based on their `x`, `y`, and `z` components.|
-| `operator[]` (Const)            | Allows access to the `x`, `y`, or `z` component of the vector by index (0 for `x`, 1 for `y`, 2 for `z`). Returns `-1` for invalid indices.|
-| `operator[]` (Non-const)        | Allows modification of the `x`, `y`, or `z` component by index (0 for `x`, 1 for `y`, 2 for `z`). Throws an exception for invalid indices. |
+| `operator[]` (Accessor)            | Allows access to the `x`, `y`, or `z` component of the vector by index (0 for `x`, 1 for `y`, 2 for `z`). Returns `-1` for invalid indices.|
+| `operator[]` (Mutator)        | Allows modification of the `x`, `y`, or `z` component by index (0 for `x`, 1 for `y`, 2 for `z`). Throws an exception for invalid indices. |
 
 
