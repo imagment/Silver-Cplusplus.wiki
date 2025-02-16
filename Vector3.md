@@ -24,22 +24,25 @@ Representation of 3D vectors and points. This class is used in places where 3D p
 
 ### Functions
 
-| Name                     | Description                                                                 |
-|--------------------------|-----------------------------------------------------------------------------|
-| `magnitude()`            | Returns the length (magnitude) of the vector.                               |
-| `magnitudeSqr()`         | Returns the squared length (magnitude) of the vector.                       |
-| `dotProduct(v1, v2)`     | Computes and returns the dot product of two Vector3 objects.                |
-| `crossProduct(v1, v2)`   | Computes and returns the cross product of two Vector3 objects as a Vector3. |
-| `VectorAngle(v1, v2)`    | Returns the angle between two Vector3 objects in radians.                   |
-| `VectorLerp(v1, v2, t)`  | Performs linear interpolation between two Vector3 objects.                  |
-| `VectorReflect(v, n)`    | Computes and returns the reflection of a vector off a surface normal.       |
-| `VectorMin(v1, v2)`      | Computes and returns the component-wise minimum of two Vector3 objects.     |
-| `VectorMax(v1, v2)`      | Computes and returns the component-wise maximum of two Vector3 objects.     |
-| `VectorRotate(v, angle)` | Rotates a Vector3 object by a given angle around the Z-axis.                |
-| `VectorMoveTowards(v, target, maxDistance)` | Moves a Vector3 object towards a target by a maximum distance.    |
-| `VectorClamp(v, min, max)` | Clamps a Vector3 object within a minimum and maximum Vector3 bounds.      |
-| `VectorClampValue(v, min, max)` | Clamps the magnitude of a Vector3 object between a minimum and maximum value. |
-| `VectorRefract(v, n, r)` | Computes the refraction of a Vector3 object through a surface with a normal and a refraction ratio. |
+### Vector3 Table
+
+| Name                                          | Description                                                                                      |
+|-----------------------------------------------|--------------------------------------------------------------------------------------------------|
+| `magnitude()`                                 | Returns the length (magnitude) of the vector.                                                    |
+| `magnitudeSqr()`                              | Returns the squared length (magnitude squared) of the vector.                                    |
+| `normalized()`                                | Returns a unit vector (normalized vector) in the same direction as the original vector.          |
+| `dotProduct(Vector3 v1, Vector3 v2)`          | Returns the dot product of two `Vector3` objects.                                                |
+| `crossProduct(Vector3 v1, Vector3 v2)`        | Returns the cross product of two `Vector3` objects.                                              |
+| `VectorAngle(Vector3 v1, Vector3 v2)`         | Returns the angle between two `Vector3` objects.                                                 |
+| `VectorLerp(Vector3 v1, Vector3 v2, double amount)` | Returns the linear interpolation between two `Vector3` objects.                                  |
+| `VectorReflect(Vector3 v, Vector3 normal)`    | Returns the reflection of a `Vector3` off a surface with a normal.                               |
+| `VectorMin(Vector3 v1, Vector3 v2)`           | Returns the minimum of two `Vector3` components.                                                 |
+| `VectorMax(Vector3 v1, Vector3 v2)`           | Returns the maximum of two `Vector3` components.                                                 |
+| `VectorRotate(Vector3 v, double angle)`       | Returns a `Vector3` rotated by a given angle around the Z-axis.                                  |
+| `VectorMoveTowards(Vector3 v, Vector3 target, double maxDistance)` | Moves a `Vector3` towards a target with a maximum distance.                                      |
+| `VectorClamp(Vector3 v, Vector3 min, Vector3 max)` | Clamps a `Vector3` between two other `Vector3` objects.                                          |
+| `VectorClampValue(Vector3 v, double min, double max)` | Clamps the magnitude of a `Vector3` between minimum and maximum values.                           |
+| `VectorRefract(Vector3 v, Vector3 n, double r)` | Returns the refraction of a `Vector3` through a surface with a normal and refraction ratio.        |
 
 
 
