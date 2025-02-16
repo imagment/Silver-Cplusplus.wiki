@@ -21,24 +21,25 @@ a Vector3 is used.
 
 ### Functions
 
-| Name                | Description |
-|---------------------|-------------|
-| `magnitude()`       | Returns the length (magnitude) of the vector. |
-| `magnitudeSqr()`    | Returns the squared length (magnitude squared) of the vector. |
-| `normalized()`      | Returns a unit vector in the same direction as the original vector (with magnitude 1). If the magnitude is 0, it returns the zero vector. |
-| `dotProduct()`      | Returns the dot product of two `Vector2` objects. |
-| `crossProduct()`    | Returns the cross product of two `Vector2` objects (as a scalar in 2D). |
-| `VectorAngle()`     | Returns the angle between two `Vector2` objects. |
-| `lineAngle()`       | Returns the angle of a line defined by two `Vector2` objects. |
-| `VectorLerp()`      | Returns the linear interpolation between two `Vector2` objects. |
-| `VectorReflect()`   | Returns the reflection of a `Vector2` off a surface with a normal. |
-| `VectorMin()`       | Returns the minimum of two `Vector2` components. |
-| `VectorMax()`       | Returns the maximum of two `Vector2` components. |
-| `VectorRotate()`    | Returns a `Vector2` rotated by a given angle. |
-| `VectorMoveTowards()`| Moves a `Vector2` towards a target with a maximum distance. |
-| `VectorClamp()`     | Clamps a `Vector2` between two other `Vector2` objects. |
-| `VectorClampValue()`| Clamps the magnitude of a `Vector2` between minimum and maximum values. |
-| `VectorRefract()`   | Returns the refraction of a `Vector2` through a surface with a normal and refraction ratio. |
+| Name                     | Description                                                                                      |
+|--------------------------|--------------------------------------------------------------------------------------------------|
+| `magnitude()`            | Returns the length (magnitude) of the vector.                                                    |
+| `magnitudeSqr()`         | Returns the squared length (magnitude squared) of the vector.                                    |
+| `normalized()`           | Returns a unit vector in the same direction as the original vector (with magnitude 1). If the magnitude is 0, it returns the zero vector. |
+| `dotProduct(Vector2 v1, Vector2 v2)` | Returns the dot product of two `Vector2` objects.                                        |
+| `crossProduct(Vector2 v1, Vector2 v2)` | Returns the cross product of two `Vector2` objects (as a scalar in 2D).               |
+| `VectorAngle(Vector2 v1, Vector2 v2)` | Returns the angle between two `Vector2` objects.                                       |
+| `lineAngle(Vector2 start, Vector2 end)` | Returns the angle of a line defined by two `Vector2` objects.                           |
+| `VectorLerp(Vector2 v1, Vector2 v2, double amount)` | Returns the linear interpolation between two `Vector2` objects.                     |
+| `VectorReflect(Vector2 v, Vector2 normal)` | Returns the reflection of a `Vector2` off a surface with a normal.                        |
+| `VectorMin(Vector2 v1, Vector2 v2)` | Returns the minimum of two `Vector2` components.                                          |
+| `VectorMax(Vector2 v1, Vector2 v2)` | Returns the maximum of two `Vector2` components.                                          |
+| `VectorRotate(Vector2 v, double angle)` | Returns a `Vector2` rotated by a given angle.                                            |
+| `VectorMoveTowards(Vector2 v, Vector2 target, double maxDistance)` | Moves a `Vector2` towards a target with a maximum distance.         |
+| `VectorClamp(Vector2 v, Vector2 min, Vector2 max)` | Clamps a `Vector2` between two other `Vector2` objects.                          |
+| `VectorClampValue(Vector2 v, double min, double max)` | Clamps the magnitude of a `Vector2` between minimum and maximum values.          |
+| `VectorRefract(Vector2 v, Vector2 n, double r)` | Returns the refraction of a `Vector2` through a surface with a normal and refraction ratio. |
+
 
 
 
