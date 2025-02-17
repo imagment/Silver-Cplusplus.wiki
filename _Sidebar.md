@@ -1,5 +1,3 @@
-# Sidebar
-
 ## Overview
 - [Welcome](https://github.com/imagment/Silver-Cplusplus/wiki#welcome-to-the-silver-cplusplus-wiki)
 
