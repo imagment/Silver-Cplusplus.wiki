@@ -6,11 +6,11 @@ a Vector3 is used.
 
 | Name | Description |
 |-----------|-------------|
+| Vector2Up        | Shorthand for writing `Vector2(0, -1)` |
 | Vector2Down      | Shorthand for writing `Vector2(0, 1)` |
 | Vector2Left      | Shorthand for writing `Vector2(-1, 0)` |
-| Vector2One       | Shorthand for writing `Vector2(1, 1)` |
 | Vector2Right     | Shorthand for writing `Vector2(1, 0)` |
-| Vector2Up        | Shorthand for writing `Vector2(0, -1)` |
+| Vector2One       | Shorthand for writing `Vector2(1, 1)` |
 | Vector2Zero      | Shorthand for writing `Vector2(0, 0)` |
 
 ### Variables
