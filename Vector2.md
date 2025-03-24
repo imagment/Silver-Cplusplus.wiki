@@ -2,16 +2,16 @@
 Representation of 2D vectors and points. This class is used in some places to represent 2D positions and vectors. In the majority of other cases,
 a Vector3 is used. 
 
-### Static Variables
+### Related constants
 
 | Name | Description |
 |-----------|-------------|
-| down      | Shorthand for writing `Vector2(0, 1)` |
-| left      | Shorthand for writing `Vector2(-1, 0)` |
-| one       | Shorthand for writing `Vector2(1, 1)` |
-| right     | Shorthand for writing `Vector2(1, 0)` |
-| up        | Shorthand for writing `Vector2(0, -1)` |
-| zero      | Shorthand for writing `Vector2(0, 0)` |
+| Vector2Down      | Shorthand for writing `Vector2(0, 1)` |
+| Vector2Left      | Shorthand for writing `Vector2(-1, 0)` |
+| Vector2One       | Shorthand for writing `Vector2(1, 1)` |
+| Vector2Right     | Shorthand for writing `Vector2(1, 0)` |
+| Vector2Up        | Shorthand for writing `Vector2(0, -1)` |
+| Vector2Zero      | Shorthand for writing `Vector2(0, 0)` |
 
 ### Variables
 | Name | Description |
