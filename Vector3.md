@@ -5,14 +5,15 @@ Representation of 3D vectors and points. This class is used in places where 3D p
 
 | Name       | Description                                  |
 |------------|----------------------------------------------|
-| down       | Shorthand for writing `Vector3(0, 1, 0)`     |
-| forward    | Shorthand for writing `Vector3(0, 0, 1)`     |
-| left       | Shorthand for writing `Vector3(-1, 0, 0)`    |
-| one        | Shorthand for writing `Vector3(1, 1, 1)`     |
-| right      | Shorthand for writing `Vector3(1, 0, 0)`     |
-| up         | Shorthand for writing `Vector3(0, -1, 0)`    |
-| zero       | Shorthand for writing `Vector3(0, 0, 0)`     |
-| backward   | Shorthand for writing `Vector3(0, 0, -1)`    |
+| Vector3Up         | Shorthand for writing `Vector3(0, -1, 0)`    |
+| Vector3Down       | Shorthand for writing `Vector3(0, 1, 0)`     |
+| Vector3Forward    | Shorthand for writing `Vector3(0, 0, 1)`     |
+| Vector3Backward   | Shorthand for writing `Vector3(0, 0, -1)`    |
+| Vector3Left       | Shorthand for writing `Vector3(-1, 0, 0)`    |
+| Vector3Right      | Shorthand for writing `Vector3(1, 0, 0)`     |
+| Vector3One        | Shorthand for writing `Vector3(1, 1, 1)`     |
+| Vector3Zero       | Shorthand for writing `Vector3(0, 0, 0)`     |
+
 
 ### Variables
 
