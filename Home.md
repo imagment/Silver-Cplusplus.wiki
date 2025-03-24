@@ -9,9 +9,6 @@ about the Silver C++ library
 * Getting Started: Learn how to set up Silver C++ and start your first project, including installation, configuration, and basic examples.
 * Advanced Features: Dive deeper into advanced and specialized features.
 
-### Example project
-Here is an example project of Flappy Bird. This game is made with Silver C++
-
 ### Why text-based games?
 Text-based games are easy to develop and have low system requirements. Since they don't rely on complex graphics or animations, developers can focus more on the core game mechanics rather than spending time on art and visual effects. This simplicity allows for a deeper emphasis on gameplay, problem-solving, and efficient design. As a result, text-based games are ideal for low-resource environments and rapid development cycles.
 
