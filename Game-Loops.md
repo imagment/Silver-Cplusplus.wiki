@@ -1,2 +1,2 @@
 ## Game Loops
-Game loops is not implemented yet in Silver C++, the game loop will handle updating all actors and components every frame, ensuring smooth and consistent behavior across different game states. 
+Game loops is not implemented yet in Silver C++, but planned for future updates.
