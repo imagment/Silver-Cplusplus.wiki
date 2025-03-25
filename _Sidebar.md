@@ -5,6 +5,7 @@
 - [Workspace](https://github.com/imagment/Silver-Cplusplus/wiki/Workspace)
 - [Actors](https://github.com/imagment/Silver-Cplusplus/wiki/Actors)
 - [Components](https://github.com/imagment/Silver-Cplusplus/wiki/Components)
+- [Game Loops](https://github.com/imagment/Silver-Cplusplus/wiki/Game-Loops)
 
 ## Classes
 - [Vector2](https://github.com/imagment/Silver-Cplusplus/wiki/Vector2)
