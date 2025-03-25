@@ -29,7 +29,7 @@ public:
 
 Name | Type | Description
 -- | -- | --
-parent | Actor* | Pointer to the actor that owns this component.
+parent | `Actor*` | Pointer to the actor that owns this component.
 
 
 <h2>Usage</h2>
