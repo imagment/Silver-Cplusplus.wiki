@@ -1,6 +1,14 @@
 ### Explanation
 Representation of 3D vectors and points. This class is used in places where 3D positions and vectors are needed. While `Vector2` is used in some scenarios for 2D representations, `Vector3` is more commonly used for 3D applications.
 
+### Constructors
+| Constructor | Description |
+|------------|-------------|
+| `Vector3(double x, double y, double z)` | Initializes a `Vector3` with the given `x`, `y`, and `z` values. Defaults to `(0.0, 0.0, 0.0)`. |
+| `Vector3(std::initializer_list<double> list)` | Initializes a `Vector3` from an initializer list, filling missing components with `0.0`. |
+| `static Vector3 from(double x, double y, double z)` | Creates a `Vector3` with the given `x`, `y`, and `z` values. Equivalent to the standard constructor but can be used for clarity. |
+
+
 ### Constants
 
 | Name       | Description                                  |
