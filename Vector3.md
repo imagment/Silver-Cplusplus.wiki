@@ -1,7 +1,7 @@
 ### Explanation
 Representation of 3D vectors and points. This class is used in places where 3D positions and vectors are needed. While `Vector2` is used in some scenarios for 2D representations, `Vector3` is more commonly used for 3D applications.
 
-### Static Variables
+### Constants
 
 | Name       | Description                                  |
 |------------|----------------------------------------------|
@@ -24,9 +24,6 @@ Representation of 3D vectors and points. This class is used in places where 3D p
 | `z`   | The z-component of the vector.               |
 
 ### Functions
-
-### Vector3 Table
-
 | Name                                          | Description                                                                                      |
 |-----------------------------------------------|--------------------------------------------------------------------------------------------------|
 | `magnitude()`                                 | Returns the length (magnitude) of the vector.                                                    |
