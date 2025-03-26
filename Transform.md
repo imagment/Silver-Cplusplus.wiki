@@ -24,7 +24,7 @@ The `Transform` class defines an object's position, rotation, and scale in 3D sp
 |--------|-------------|  
 | std::shared_ptr<Component> Clone() const | Creates and returns a copy of this `Transform` object. |  
 | void Translate(Vector3 offset) | Moves the object by a given offset. |  
-| void Update(float deltaTime) | Update function (currently unused). |  
+
 
 
 
