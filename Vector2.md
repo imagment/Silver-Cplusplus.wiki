@@ -14,12 +14,12 @@ Representation of 2D vectors and points. This class is used in some places to re
 
 | Name | Description |
 |-----------|-------------|
-| Vector2Up        | Shorthand for writing `Vector2(0, -1)` |
-| Vector2Down      | Shorthand for writing `Vector2(0, 1)` |
-| Vector2Left      | Shorthand for writing `Vector2(-1, 0)` |
-| Vector2Right     | Shorthand for writing `Vector2(1, 0)` |
-| Vector2One       | Shorthand for writing `Vector2(1, 1)` |
-| Vector2Zero      | Shorthand for writing `Vector2(0, 0)` |
+| `Vector2Up`        | Shorthand for writing `Vector2(0, -1)` |
+| `Vector2Down`      | Shorthand for writing `Vector2(0, 1)` |
+| `Vector2Left`      | Shorthand for writing `Vector2(-1, 0)` |
+| `Vector2Right`     | Shorthand for writing `Vector2(1, 0)` |
+| `Vector2One`       | Shorthand for writing `Vector2(1, 1)` |
+| `Vector2Zero`      | Shorthand for writing `Vector2(0, 0)` |
 
 ### Variables
 | Name | Description |
