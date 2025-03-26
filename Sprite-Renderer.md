@@ -5,7 +5,18 @@ The `SpriteRenderer` class handles how objects appear on screen. It manages:
 - Transparency and colors  
 - Special text formatting  
 
-## Constructors  
+## Constructors   
+
+| Constructor                                                                 | Description                                                                                             |  
+|-----------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------|  
+| `SpriteRenderer()`                                                           | Default constructor.        |  
+| `SpriteRenderer(std::string newShape)`                                        | Initializes the sprite with a specific shape.                                                            |  
+| `SpriteRenderer(std::string newShape, Vector2 newPivot)`                     | Initializes the sprite with a specific shape and pivot.                                                   |  
+| `SpriteRenderer(bool useRelative, Vector2 newPivot, std::string newShape)`   | Initializes the sprite with a specific shape, pivot, and a flag indicating whether the pivot is relative.|  
+| `SpriteRenderer(bool useRelative, Vector2 newPivot, std::string newShape, bool transparent, bool markdown, Color newColor)` | Initializes the sprite with shape, pivot, transparency, markdown support, and color.  |  
+| `SpriteRenderer(const SpriteRenderer& other)`                               | Copy constructor. Initializes the sprite by copying another `SpriteRenderer` instance.                  |
+| `SpriteRenderer& operator=(const SpriteRenderer& other)`                     | Copy assignment operator, creates a copy of another `SpriteRenderer` instance.                          |
+
 
 
 ## Member Variables
