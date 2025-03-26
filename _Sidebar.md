@@ -7,6 +7,7 @@
 - [Components](https://github.com/imagment/Silver-Cplusplus/wiki/Components)
 - [Game Loops](https://github.com/imagment/Silver-Cplusplus/wiki/Game-Loops)
 
-## Classes
+## Silver Mathematics
 - [Vector2](https://github.com/imagment/Silver-Cplusplus/wiki/Vector2)
 - [Vector3](https://github.com/imagment/Silver-Cplusplus/wiki/Vector3)
+- [Rect](https://github.com/imagment/Silver-Cplusplus/wiki/Rect)
