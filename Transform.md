@@ -10,7 +10,15 @@ The `Transform` class defines an object's position, rotation, and scale in 3D sp
 | Transform(const Transform& other) | Copy constructor. |  
 | Transform& operator=(const Transform& other) | Copy assignment operator. |  
 
-## Public Methods  
+## Members  
+
+| Member | Type | Description |  
+|--------|------|-------------|  
+| Vector3 position | Vector3 | The position of the object in 3D space. Defaults to (0,0,0). |  
+| double rotation | double | The rotation of the object (in degrees or radians, depending on usage). Defaults to 0.0. |  
+| Vector3 scale | Vector3 | The scale of the object. Defaults to (1,1,1). |
+
+## Functions
 
 | Method | Description |  
 |--------|-------------|  
@@ -18,11 +26,5 @@ The `Transform` class defines an object's position, rotation, and scale in 3D sp
 | void Translate(Vector3 offset) | Moves the object by a given offset. |  
 | void Update(float deltaTime) | Update function (currently unused). |  
 
-## Public Members  
 
-| Member | Type | Description |  
-|--------|------|-------------|  
-| Vector3 position | Vector3 | The position of the object in 3D space. Defaults to (0,0,0). |  
-| double rotation | double | The rotation of the object (in degrees or radians, depending on usage). Defaults to 0.0. |  
-| Vector3 scale | Vector3 | The scale of the object. Defaults to (1,1,1). |  
 
