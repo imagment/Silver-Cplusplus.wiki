@@ -1,6 +1,14 @@
 ### Explanation
-Representation of 2D vectors and points. This class is used in some places to represent 2D positions and vectors. In the majority of other cases,
-a Vector3 is used. 
+Representation of 2D vectors and points. This class is used in some places to represent 2D positions and vectors.
+
+## Constructors
+
+| Constructor | Description |
+|------------|-------------|
+| `Vector2(double x_, double y_)` | Default constructor. Initializes x and y, with default values of 0.0. |
+| `Vector2(std::initializer_list<double> list)` | Allows initialization using `{x, y}` format. If fewer elements are provided, missing values default to 0.0. |
+| `Vector2(const Vector3 &v3)` | Constructs a `Vector2` from a `Vector3`, taking only the x and y components. |
+
 
 ### Constants
 
