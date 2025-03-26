@@ -12,12 +12,12 @@ The `SpriteRenderer` class handles how objects appear on screen. It manages:
 
 | Variable Name        | Description                                                                                             |
 |----------------------|---------------------------------------------------------------------------------------------------------|
-| useRelativePivot     | A boolean indicating whether the pivot is relative.                                                     |
-| pivot                | A Vector2 that defines the position of the pivot.                                                       |
-| pivotFactor          | A Vector2 that represents the default pivot factor.                                                     |
-| isTransparent        | A boolean that determines if the sprite is transparent.                                                 |
-| spriteColor          | A Color representing the color of the sprite.                                                           |
-| useMarkdown          | A boolean that indicates whether markdown support is used for the sprite.                               |
+| `useRelativePivot`     | A boolean indicating whether the pivot is relative.                                                     |
+| `pivot`                | A Vector2 that defines the position of the pivot.                                                       |
+| `pivotFactor`          | A Vector2 that represents the default pivot factor.                                                     |
+| `isTransparent`        | A boolean that determines if the sprite is transparent.                                                 |
+| `spriteColor`         | A Color representing the color of the sprite.                                                           |
+| `useMarkdown`          | A boolean that indicates whether markdown support is used for the sprite.                               |
 
 ## Member Functions
 
