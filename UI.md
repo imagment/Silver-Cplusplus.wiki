@@ -10,7 +10,7 @@ The `UI` class is a component that marks an object as a UI element. If an object
 | `UI(const UI& other)` | Copy constructor that duplicates an existing `UI` component. |
 
 
-## Member Functions
+## Functions
 
 | Function | Description |
 |----------|-------------|
