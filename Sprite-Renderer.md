@@ -23,34 +23,36 @@ The `SpriteRenderer` class handles how objects appear on screen. It manages:
 
 | Function Name             | Description                                                                                             |
 |---------------------------|---------------------------------------------------------------------------------------------------------|
-| getShape()                | Returns the shape of the sprite as a string.                                                            |
-| setShape(std::string)     | Sets the shape of the sprite to the specified string.                                                   |
-| alignShapeTo(double)      | Aligns the shape to the specified alignment value.                                                     |
-| GetSize()                 | Returns the size of the sprite as a Vector2.                                                           |
-| GetPivot()                | Returns the pivot of the sprite as a Vector2.                                                          |
-| GetPivotBounds()          | Returns the bounding box of the pivot as a tuple of four integers.                                     |
-| GetCellString(int, int)   | Returns the string representation of the sprite at the specified column and line.                      |
-| CalculatePivotExpansion() | Calculates the expansion of the sprite around the pivot.                                               |
-| Update(float)             | Updates the sprite renderer based on the given delta time.                                              |
+| `std::shared_ptr<Component> Clone() const` | Creates and returns a copy of this `SpriteRenderer` object. |  
+| `getShape()`               | Returns the shape of the sprite as a string.                                                            |
+| `setShape(std::string)`    | Sets the shape of the sprite to the specified string.                                                   |
+| `alignShapeTo(double)`     | Aligns the shape to the specified alignment value.                                                     |
+| `GetSize()`                | Returns the size of the sprite as a `Vector2`.                                                          |
+| `GetPivot()`               | Returns the pivot of the sprite as a `Vector2`.                                                         |
+| `GetPivotBounds()`         | Returns the bounding box of the pivot as a tuple of four integers.                                      |
+| `GetCellString(int, int)`  | Returns the string representation of the sprite at the specified column and line.                       |
+| `CalculatePivotExpansion()`| Calculates the expansion of the sprite around the pivot.                                                |
+| `Update(float)`            | Updates the sprite renderer based on the given delta time.                                               |
+
 
 ## Private Member Variables
 
 | Variable Name        | Description                                                                                             |
 |----------------------|---------------------------------------------------------------------------------------------------------|
-| shape                | The shape of the sprite.                                                                                |
-| cleanShape           | A clean version of the shape.                                                                           |
-| spriteWidth          | The width of the sprite.                                                                                |
-| spriteHeight         | The height of the sprite.                                                                               |
-| ss                   | A stringstream used for storing sprite-related data.                                                    |
-| ansiExtracted        | A vector storing the extracted ANSI data for the sprite.                                                |
-
+| `shape`              | The shape of the sprite.                                                                                |
+| `cleanShape`         | A clean version of the shape.                                                                           |
+| `spriteWidth`        | The width of the sprite.                                                                                |
+| `spriteHeight`       | The height of the sprite.                                                                               |
+| `ss`                 | A stringstream used for storing sprite-related data.                                                    |
+| `ansiExtracted`      | A vector storing the extracted ANSI data for the sprite.                                                |
 
 ## Related Functions
 
-| Function Name      | Description                                                                                             |
-|--------------------|---------------------------------------------------------------------------------------------------------|
+| Function Name                  | Description                                                                                             |
+|---------------------------------|---------------------------------------------------------------------------------------------------------|
 | `StripAnsi(const std::string& input)` | Strips ANSI escape codes from the input string, returning the clean string without formatting.       |
 | `ExtractAnsi(const std::string& input)` | Extracts ANSI escape codes from the input string, returning a 2D vector of strings containing the ANSI sequences. |
+
 
 ## Notes
 
