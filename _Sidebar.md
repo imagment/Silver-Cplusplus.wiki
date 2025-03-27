@@ -16,3 +16,4 @@
 - [Transform](https://github.com/imagment/Silver-Cplusplus/wiki/Transform)
 - [Sprite Renderer](https://github.com/imagment/Silver-Cplusplus/wiki/Sprite-Renderer)
 - [UI](https://github.com/imagment/Silver-Cplusplus/wiki/UI)
+- [Camera](https://github.com/imagment/Silver-Cplusplus/wiki/Camera)
