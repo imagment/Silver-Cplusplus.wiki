@@ -15,6 +15,5 @@ The `UI` class is a component that marks an object as a UI element. If an object
 | Function | Description |
 |----------|-------------|
 | `std::shared_ptr<Component> Clone() const override` | Creates a deep copy of the `UI` component and returns it as a `std::shared_ptr<Component>`. |
-| `void Update(float deltaTime)` | Updates the UI component (currently does nothing). |
 | `UI& operator=(const UI& other)` | Copy assignment operator that assigns one `UI` component to another. |
 
