@@ -43,7 +43,6 @@ The `SpriteRenderer` class handles how objects appear on screen. It manages:
 | `GetPivotBounds()`         | Returns the bounding box of the pivot as a tuple of four integers.                                      |
 | `GetCellString(int, int)`  | Returns the string representation of the sprite at the specified column and line.                       |
 | `CalculatePivotExpansion()`| Calculates the expansion of the sprite around the pivot.                                                |
-| `Update(float)`            | Updates the sprite renderer based on the given delta time.                                               |
 
 
 ## Private Member Variables
