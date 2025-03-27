@@ -21,40 +21,41 @@ The `SpriteRenderer` class handles how objects appear on screen. It manages:
 
 ## Member Variables
 
-| Variable Name        | Description                                                                                             |
-|----------------------|---------------------------------------------------------------------------------------------------------|
-| `useRelativePivot`     | A boolean indicating whether the pivot is relative.                                                     |
-| `pivot`                | A Vector2 that defines the position of the pivot.                                                       |
-| `pivotFactor`          | A Vector2 that represents the default pivot factor.                                                     |
-| `isTransparent`        | A boolean that determines if the sprite is transparent.                                                 |
-| `spriteColor`         | A Color representing the color of the sprite.                                                           |
-| `useMarkdown`          | A boolean that indicates whether markdown support is used for the sprite.                               |
+| Variable Name        | Type                 | Description                                                                                             |
+|----------------------|-----------------------------------------------|----------------------------------------------------------|
+| `useRelativePivot`     | `bool`          | A boolean indicating whether the pivot is relative.                                                     |
+| `pivot`                | `Vector2`       | A Vector2 that defines the position of the pivot.                                                       |
+| `pivotFactor`          | `Vector2`       | A Vector2 that represents the default pivot factor.                                                     |
+| `isTransparent`        | `bool`          | A boolean that determines if the sprite is transparent.                                                 |
+| `spriteColor`          | `Color`         | A Color representing the color of the sprite.                                                           |
+| `useMarkdown`          | `bool`          | A boolean that indicates whether markdown support is used for the sprite.                               |
 
 ## Member Functions
 
 | Function Name             | Description                                                                                             |
 |---------------------------|---------------------------------------------------------------------------------------------------------|
-| `std::shared_ptr<Component> Clone() const` | Creates and returns a copy of this `SpriteRenderer` object. |  
-| `getShape()`               | Returns the shape of the sprite as a string.                                                            |
-| `setShape(std::string)`    | Sets the shape of the sprite to the specified string.                                                   |
-| `alignShapeTo(double)`     | Aligns the shape to the specified alignment value.                                                     |
-| `GetSize()`                | Returns the size of the sprite as a `Vector2`.                                                          |
-| `GetPivot()`               | Returns the pivot of the sprite as a `Vector2`.                                                         |
-| `GetPivotBounds()`         | Returns the bounding box of the pivot as a tuple of four integers.                                      |
-| `GetCellString(int, int)`  | Returns the string representation of the sprite at the specified column and line.                       |
-| `CalculatePivotExpansion()`| Calculates the expansion of the sprite around the pivot.                                                |
-
+| `std::shared_ptr<Component> Clone() const`              | Creates and returns a copy of this `SpriteRenderer` object.                                               |
+| `std::string getShape()`                                | Returns the shape of the sprite as a string.                                                            |
+| `void setShape(std::string)`                            | Sets the shape of the sprite to the specified string.                                                   |
+| `void alignShapeTo(double)`                             | Aligns the shape to the specified alignment value.                                                     |
+| `Vector2 GetSize()`                                     | Returns the size of the sprite as a `Vector2`.                                                          |
+| `Vector2 GetPivot()`                                    | Returns the pivot of the sprite as a `Vector2`.                                                         |
+| `std::tuple<int, int, int, int> GetPivotBounds()`       | Returns the bounding box of the pivot as a tuple of four integers.                                      |
+| `std::string GetCellString(int, int)`                   | Returns the string representation of the sprite at the specified column and line.                       |
+| `std::tuple<int, int, int, int> CalculatePivotExpansion()` | Calculates the expansion of the sprite around the pivot.                                                |
 
 ## Private Member Variables
 
-| Variable Name        | Description                                                                                             |
-|----------------------|---------------------------------------------------------------------------------------------------------|
-| `shape`              | The shape of the sprite.                                                                                |
-| `cleanShape`         | A clean version of the shape.                                                                           |
-| `spriteWidth`        | The width of the sprite.                                                                                |
-| `spriteHeight`       | The height of the sprite.                                                                               |
-| `ss`                 | A stringstream used for storing sprite-related data.                                                    |
-| `ansiExtracted`      | A vector storing the extracted ANSI data for the sprite.                                                |
+
+| Variable Name        | Type                         | Description                                                                                             |
+|----------------------|------------------------------|---------------------------------------------------------------------------------------------------------|
+| `shape`              | `std::string`                | The shape of the sprite.                                                                                |
+| `cleanShape`         | `std::string`                | A clean version of the shape.                                                                           |
+| `spriteWidth`        | `int`                        | The width of the sprite.                                                                                |
+| `spriteHeight`       | `int`                        | The height of the sprite.                                                                               |
+| `ss`                 | `std::stringstream`          | A stringstream used for storing sprite-related data.                                                    |
+| `ansiExtracted`      | `std::vector<std::vector<std::string>>` | A vector storing the extracted ANSI data for the sprite.                                                |
+
 
 ## Related Functions
 
