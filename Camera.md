@@ -18,29 +18,24 @@ The `Camera` class is a component that controls the rendering area and view sett
 ### Rendering & Video Control
 | Method | Description |
 |--------|-------------|
-| `RenderFrame()` | Renders the current frame. |
-| `StartVideo()` | Starts video capturing. |
-| `StopVideo()` | Stops video capturing. |
+| `void RenderFrame()` | Renders the current frame. |
+| `void StartVideo()` | Starts video capturing. |
+| `void StopVideo()` | Stops video capturing. |
 
 ### Transformation & Positioning
 | Method | Description |
 |--------|-------------|
-| `GetScreenPosition(Vector3 pos)` | Converts a 3D position into screen coordinates. |
-| `ShakeCameraOnce(float intensity)` | Applies a single camera shake effect. |
-| `ShakeCamera(float intensity, int shakes, float delay)` | Repeatedly shakes the camera. |
+| `Vector2 GetScreenPosition(Vector3 pos)` | Converts a 3D position into screen coordinates. |
+| `void ShakeCameraOnce(float intensity)` | Applies a single camera shake effect. |
+| `void ShakeCamera(float intensity, int shakes, float delay)` | Repeatedly shakes the camera. |
 
 ### Camera Settings
 | Method | Description |
 |--------|-------------|
-| `EraseCamera()` | Clears the camera display. |
-| `getCameraZone()` | Retrieves the camera’s viewable area. |
+| `void EraseCamera()` | Clears the camera display. |
+| `Rect getCameraZone()` | Retrieves the camera’s viewable area. |
 | `getScale()` | Returns the current camera scale. |
 | `setScale(Vector3 scale)` | Sets the camera scale. |
-
-### Updates
-| Method | Description |
-|--------|-------------|
-| `Update(float deltaTime)` | Updates the camera state. |
 
 ## Public Members
 
